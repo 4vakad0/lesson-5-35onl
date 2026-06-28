@@ -27,6 +27,7 @@ public class Main {
         }
         System.out.println();
 
+        // Сумма всех элементов массива
         int result = 0;
         for (int i = 0; i < aLenght; i++) {
             for (int j = 0; j < bLenght; j++) {

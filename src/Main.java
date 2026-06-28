@@ -10,15 +10,24 @@ public class Main {
         System.out.println("Введите количество столбцов массива: ");
         int bLenght = input.nextInt();
 
-        int[][] mas = new int[aLenght][bLenght];
-
+        char[][] mas = new char[aLenght][bLenght];
+        char white = 'W';
+        char black = 'B';
         for (int i = 0; i < aLenght; i++) {
             for (int j = 0; j < bLenght; j++) {
-                mas[i][j] = (int)(Math.random() * 100) ;
+                if((i + j) % 2 == 0) {
+                    mas[i][j] = white;
+                }else  {
+                    mas[i][j] = black;
+                }
+
+
+
             }
         }
 
-        System.out.println("Двумерный массив: ");
+
+        System.out.println("Двумерный массив c " + aLenght + " строками и " + bLenght + " столбцами: ");
         for (int i = 0; i < aLenght; i++) {
             for (int j = 0; j < bLenght; j++) {
                 System.out.print(mas[i][j] + " ");

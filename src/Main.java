@@ -10,19 +10,20 @@ public class Main {
         System.out.println("Введите количество столбцов массива: ");
         int bLenght = input.nextInt();
 
-        char[][] mas = new char[aLenght][bLenght];
-        char white = 'W';
-        char black = 'B';
+        int[][] mas = new int[aLenght][bLenght];
+
+        int startNumber = 0;
         for (int i = 0; i < aLenght; i++) {
-            for (int j = 0; j < bLenght; j++) {
-                if((i + j) % 2 == 0) {
-                    mas[i][j] = white;
-                }else  {
-                    mas[i][j] = black;
+            if (i % 2 == 0) {
+                for (int j = 0; j < bLenght; j++) {
+                    mas[i][j] = startNumber;
+                    startNumber++;
                 }
-
-
-
+            }else {
+                for (int j = bLenght - 1; j >= 0; j--) {
+                    mas[i][j] = startNumber;
+                    startNumber++;
+                }
             }
         }
 

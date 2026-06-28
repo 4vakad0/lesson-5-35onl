@@ -27,6 +27,24 @@ public class Main {
         }
         System.out.println();
 
+        System.out.println("Введите число для прибавления к каждому элементу двумерного массива");
+        int nomber = input.nextInt();
+        // Прибавлякм числов введенное пользователем к кадому элементу массива
+        for (int i = 0; i < aLenght; i++) {
+            for (int j = 0; j < bLenght; j++) {
+                mas[i][j] = mas[i][j] + nomber;
+            }
+        }
+        // Выводим новый массив
+
+        System.out.println("Массив после прибавления");
+        for (int i = 0; i < aLenght; i++) {
+            for (int j = 0; j < bLenght; j++) {
+                System.out.print(mas[i][j] + " ");
+            }
+            System.out.println();
+        }
+
     }
 
 }
